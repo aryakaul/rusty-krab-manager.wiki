@@ -13,6 +13,7 @@ Lines that begin with a '#' and lines that have !=3 fields are ignored.
 
 All tags present in the task file _must_ be present in the config file.
 
+Here are the current list of keyboard shortcuts:
 ```
 j - scroll down in ALL TASKS table
 k - scroll up in ALL TASKS table
