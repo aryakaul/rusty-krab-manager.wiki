@@ -1,4 +1,10 @@
-The `rusty-krab-manager` will not be released on `cargo` in the beta release. In the meantime, install and use with the following code:
+The `rusty-krab-manager` is uploaded on crates.io (find it [here](https://crates.io/crates/rusty-krab-manager/0.1.0)). To install, just run
+
+```
+cargo install rusty-krab-manager
+```
+
+You can now run the executable `rusty-krab-manager` at the terminal to launch. Alternatively, you can use the git version. In this case, run
 
 ```
 git clone https://github.com/aryakaul/rusty-krab-manager
