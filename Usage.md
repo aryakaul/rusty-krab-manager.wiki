@@ -20,4 +20,5 @@ k - scroll up in ALL TASKS table
 p - pause/resume timer
 c - complete current task and select new one (must manually delete/comment out this task from your task file)
 f - fast forward current task bar to completion
+q - quit rusty-krab-manager
 ```
