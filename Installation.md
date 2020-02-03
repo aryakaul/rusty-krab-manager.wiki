@@ -11,3 +11,5 @@ git clone https://github.com/aryakaul/rusty-krab-manager
 cd rusty-krab-manager
 cargo run
 ```
+
+NOTE: if encountering `failed to run custom build command for 'alsa-sys v0.1.2'` try installing `libasound2-dev` 
