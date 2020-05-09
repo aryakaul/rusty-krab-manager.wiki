@@ -1,4 +1,4 @@
-Once the configuration is set. The next step is to generate a comma separated file containing your tasks. See an example below:
+Once the configuration is set. (Note: config file is mandatory) The next step is to generate a comma separated file containing your tasks. See an example below:
 
 ```
 schoolwork,  Genetics Problem Set,  2019-12-10 12:20
