@@ -18,6 +18,7 @@ Here are the current list of keyboard shortcuts:
 j - scroll down in ALL TASKS table
 k - scroll up in ALL TASKS table
 p - pause/resume timer
+r - reroll the given task without marking it as complete in task counter table
 c - complete current task and select new one (must manually delete/comment out this task from your task file)
 f - fast forward current task bar to completion
 q - quit rusty-krab-manager
