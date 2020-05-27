@@ -1,4 +1,4 @@
-The `rusty-krab-manager` is uploaded on crates.io (find it [here](https://crates.io/crates/rusty-krab-manager/0.1.0)). To install, just run
+The `rusty-krab-manager` is uploaded on crates.io (find it [here](https://crates.io/crates/rusty-krab-manager/)). To install, just run
 
 ```
 cargo install rusty-krab-manager
