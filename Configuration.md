@@ -12,7 +12,6 @@ task_filepath = "/home/USERNAME/PATH_TO_TASKS"
 sound_filepath = "/home/USERNAME/PATH_TO_SOUND" #NOTE: Ocean_man.mp3 is included in repo!
 
 # put tags for each assignment. Order dictates the rest
-#tags = [ "rando-projects", "schoolwork", "personal" ]
 tags = [ "schoolwork", "job", "other" ]
 
 # boolean to indicate if we should use due dates to weight the assignments
@@ -32,7 +31,7 @@ maxno_short_breaks = 2
 ## i.e. if you have two tags: ["schoolwork", "personal"] and weights
 ## on monday are given as [0.8, 0.2] then a new assignment from the
 ## schoolwork tag will be given with 80% probability, and a new one
-## from the homework tag will be given with 20% probability
+## from the personal tag will be given with 20% probability
 [weights]
 mon = [ 0.2, 0.7, 0.1 ]
 tue = [ 0.4, 0.5, 0.1 ]
