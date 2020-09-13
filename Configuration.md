@@ -16,8 +16,9 @@ tags = [ "schoolwork", "job", "other" ]
 
 # boolean to indicate if we should use due dates to weight the assignments
 ## when 'true' assignments due earlier will have a higher probability of 
-## being pulled. When 'false' equal weight to all assignments
-use_due_dates = [ false, true, false ]
+## being pulled (see wiki FAQ for more info). 
+## When 'false' equal weight to all assignments
+use_due_dates = [ false, true, true ]
 
 # timings for tasks/breaks/longbreaks in minutes
 short_break_time = 1
