@@ -1,4 +1,4 @@
-## How does `rusty-krab-manager` use the due dates?
+## How does the `rusty-krab-manager` use the due dates?
 
 The `rusty-krab-manager` uses the due-dates you've selected to bias the selection of tasks towards those tasks due earliest. Consider the following 3 tasks:
 
