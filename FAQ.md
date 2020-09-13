@@ -16,6 +16,6 @@ Then we compute a pdf by normalizing by the sum of the previous values. `Early T
 
 If the tag `Example` is randomly selected by the `rusty-krab-manager` then we have a 4/7 chance to select the `Early Task` a 2/7 chance to select the `Later Task` and a 1/7 chance to select the `Latest Task`. 
 
-## I changed the task file, but I don't see RKM updating the task table or the stats page!
+## I changed the task file, but RKM isn't updating!
 
 RKM only reads changes from the task file when it changes tasks (either through 'r', 'c', or the timer running through). Also, RKM will only save tasks in the task file whose due date is in the future!
