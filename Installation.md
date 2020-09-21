@@ -12,4 +12,8 @@ cd rusty-krab-manager
 cargo run
 ```
 
+Updating a cargo package is a little odd; however, I use and recommend [cargo-update](https://github.com/nabijaczleweli/cargo-update). With that package installed one can just run `cargo install-update rusty-krab-manager` to update to the latest version on `cargo`. If you're using the git version, just run `git pull` to get the latest git version of the repo.
+
 **NOTE**: the `rodio` crate requires ALSA, if you encounter `failed to run custom build command for 'alsa-sys v0.1.2'` try installing `libasound2-dev` 
+
+**NOTE**: if either of the install methods above aren't possible, open an issue and let me know! I only use a Linux environment, but happy to try and make the install process for others!
