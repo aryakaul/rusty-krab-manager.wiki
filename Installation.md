@@ -1,10 +1,17 @@
-The `rusty-krab-manager` is uploaded on crates.io (find it [here](https://crates.io/crates/rusty-krab-manager/)). To install, just run
+# Crates Install
+The `rusty-krab-manager` is uploaded on crates.io (find it [here](https://crates.io/crates/rusty-krab-manager/)). This is probably the best way to get it. To install, just run
 
 ```
 cargo install rusty-krab-manager
 ```
 
-You can now run the executable `rusty-krab-manager` at the terminal to launch. Alternatively, you can use the git version. In this case, run
+You can now run the executable `rusty-krab-manager` at the terminal to launch. 
+
+# AUR Install
+[@Orhun](github.com/orhun) has been kind enough to make a [AUR](https://aur.archlinux.org/packages/rusty-krab-manager/) package. Download `rusty-krab-manager` with your preferred AUR helper. 
+
+# Git Install
+Alternatively, you can use the git version. This might have features in development but is also more prone to braking. In this case, run
 
 ```
 git clone https://github.com/aryakaul/rusty-krab-manager
