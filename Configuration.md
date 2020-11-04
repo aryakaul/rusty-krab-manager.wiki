@@ -1,6 +1,6 @@
 The `rusty-krab-manager` uses [dirs](https://docs.rs/dirs/1.0.5/dirs/index.html) to find the config folder (`$CONFIG`). Then, it looks for the file `$CONFIG/rusty-krab-manager/config.toml` to read from. If it doesn't find one, it automatically uses the example task file in the assets/ directory.
 
-Also, note that environment variables like $HOME won't work. `rusty-krab-manager` doesn't have access to these.
+Also, note that environment variables like `$HOME` won't work. `rusty-krab-manager` doesn't have access to these.
 
 Currently, all fields must be specified in this config file. See below example:
 
