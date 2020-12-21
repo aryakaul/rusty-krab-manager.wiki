@@ -8,7 +8,7 @@ cargo install rusty-krab-manager
 You can now run the executable `rusty-krab-manager` at the terminal to launch. 
 
 # AUR Install
-[Orhun](github.com/orhun) has been kind enough to make a [AUR](https://aur.archlinux.org/packages/rusty-krab-manager/) package. Download `rusty-krab-manager` with your preferred AUR helper. 
+[@Orhun](https://github.com/orhun) has been kind enough to make a [AUR](https://aur.archlinux.org/packages/rusty-krab-manager/) package. Download `rusty-krab-manager` with your preferred AUR helper. 
 
 # Git Install
 Alternatively, you can use the git version. This might have features in development but is also more prone to braking. In this case, run
