@@ -16,7 +16,7 @@ Alternatively, you can use the git version. This might have features in developm
 ```
 git clone https://github.com/aryakaul/rusty-krab-manager
 cd rusty-krab-manager
-cargo run
+cargo run --release
 ```
 
 Updating a cargo package is a little odd; however, I use and recommend [cargo-update](https://github.com/nabijaczleweli/cargo-update). With that package installed one can just run `cargo install-update rusty-krab-manager` to update to the latest version on `cargo`. If you're using the git version, just run `git pull` to get the latest git version of the repo.
