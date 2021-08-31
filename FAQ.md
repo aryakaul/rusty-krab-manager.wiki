@@ -12,7 +12,7 @@ All of these tasks are grouped under the tag of `Example`. Let's assume that the
 
 Then, we take the largest time (in this case `5760`) and we divide that value by the rest of the other values. This leads to the following values `Early Task` --> 5760/1440 = 4, `Later Task` --> 5760/2880 = 2, `Latest Task` --> 5760/5760 = 1.
 
-Then we compute a pdf by normalizing by the sum of the previous values. `Early Task` --> 4/7, `Later Task` --> 2/7, `Latest Task` --> 1/7.
+Then we compute a probability distribution function by normalizing by the sum of the previous values. `Early Task` --> 4/7, `Later Task` --> 2/7, `Latest Task` --> 1/7.
 
 If the tag `Example` is randomly selected by the `rusty-krab-manager` then we have a 4/7 chance to select the `Early Task` a 2/7 chance to select the `Later Task` and a 1/7 chance to select the `Latest Task`. 
 
