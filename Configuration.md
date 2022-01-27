@@ -10,9 +10,6 @@ Currently, all fields must be specified in this config file. See below example:
 # path to the task file
 task_filepath = "/home/USERNAME/PATH_TO_TASKS"
 
-# path to notification sound
-sound_filepath = "/home/USERNAME/PATH_TO_SOUND" #NOTE: Ocean_man.mp3 is included in repo!
-
 # put tags for each assignment. Order dictates the rest
 tags = [ "schoolwork", "job", "other" ]
 
@@ -29,6 +26,11 @@ task_time = 20
 
 # number of small breaks before big break
 maxno_short_breaks = 2
+
+[sound]
+# path to notification sound
+file = "/home/USERNAME/PATH_TO_SOUND" #NOTE: Ocean_man.mp3 is included in repo!
+volume = 0.6
 
 # weights for each tag project are broken down by day of the week.
 ## i.e. if you have two tags: ["schoolwork", "personal"] and weights
